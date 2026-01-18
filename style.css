@@ -1,0 +1,921 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+body{
+    width: 100%;
+    height:auto;
+    margin: 0;
+    padding: 0;
+     background-image: url(image/bg.jpg);
+}
+.section1{
+   width: 100%;
+   height: 100vh;
+        background: linear-gradient(to right ,#08d3e267 25% ,#3e8f8823 75%), url(image/bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-repeat:repeat;
+   background-position: center;
+   background-repeat:no-repeat;
+ 
+}
+.section2{
+    width: 100%;
+    height: 21vh;
+      background: linear-gradient(90deg ,#08d3e267 25% ,#3e8f8834 75%), url(image/bg.jpg);
+       place-items: center;
+
+
+}
+@media(max-width:1024px){
+   body{
+    flex-direction: column;
+   }
+
+.section1{
+    width: 100%;
+    height:auto;
+
+    flex-direction: column;
+    display: flex;
+}
+.section2{
+    width: 100%;
+    height: auto;
+    
+}
+}
+
+.section1 .block{
+    width: 90%;
+    display: flex;
+      place-self: center;
+}
+
+
+.section1 .parent1{
+    
+    width: 50%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    
+}
+.section1 .parent2{
+
+    width: 50%;
+    height: 100vh;
+    flex-direction: column;
+
+}
+
+@media(max-width:1024px){
+    .section1 .block{
+    width: 100%;
+    display: flex;
+      place-self: center;
+      flex-direction: column;
+      overflow: hidden;
+}
+
+    .section1 .parent1{
+    display:flex;
+
+    width: 100%;
+    height: auto;
+
+    
+}
+.section1 .parent2{
+    display: flex;
+
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+ 
+
+}
+}
+.parent1  .dots{
+    position: absolute;
+    right: 0;
+    top: 5%;
+}
+.section1 .parent1 .child1{
+    
+    width: 30%;
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+.section1 .parent1 .child2{
+
+    width: 70%;
+    height:100vh;
+    display: flex;
+
+}
+
+@media(max-width:1024px){
+    .parent1  .dots{
+    position: absolute;
+    left: 0;
+    top: 15%;
+}
+
+ .section1 .block.parent1 .child1{
+   
+    width: auto;
+    height:100vh;
+
+}
+  .section1 .block .parent1 .child2{
+
+    width:auto;
+    height:100vh;
+
+}
+}
+
+.parent2 .child1{
+    
+    width: 100%;
+    height: 15vh;
+
+
+
+  
+}
+
+.parent2 .child2{
+    
+    width: 100%;
+    height: 70vh;
+    display: flex;
+     align-items: center;
+    flex-direction: column;
+   
+}
+
+.parent2 .child3{
+    
+    width: 100%;
+    height: 15vh;
+   
+}
+
+@media(max-width:1024px){
+
+.parent2 .child1{
+    width: 100%;
+    height: 9vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index:999;
+}
+
+.parent2 .child2{
+height: 60vh;
+   
+}
+
+.parent2 .child3{
+  height:9vh;
+
+
+}
+
+}
+@media(max-width:820px)
+{
+    .parent2 .child1{
+    width: 100%;
+    height: 9vh;
+    
+}
+
+.parent2 .child2{
+height: 80vh;
+
+}
+
+.parent2 .child3{
+  height:9vh;
+
+
+}
+}
+
+
+@media(max-width:768px){
+
+.parent2 .child1{
+    width: 100%;
+    height: 9vh;
+    
+}
+
+.parent2 .child2{
+height: auto;
+
+}
+
+.parent2 .child3{
+  height:9vh;
+
+
+}
+
+}
+
+
+.parent1 .child1  .flightimg{
+    place-self: end;
+ width: 4.5rem;
+ justify-content: flex-end;
+ margin-top: 40px;
+
+}
+.parent1 .line{
+  
+ width: 3px;
+ height: 230px;
+ background-color: white;
+place-self: end;
+text-align: center;
+align-items: center;
+justify-content: center;
+margin-right: 30px;
+margin-top: 60px;
+margin-bottom: 60px;
+}
+
+.parent1 .child1 .logo{
+ display: flex;
+ flex-direction: column;
+ gap: 2rem;
+ list-style-type: none;
+
+    
+}
+
+.parent1 .child1 .logo li{
+    font-size:1.7rem;
+    display: flex;
+    justify-content: center;
+    text-align:end;
+       place-self: end;
+       margin-right: 20px;
+}
+.parent1 .child1 .logo li a{
+    text-decoration: none;
+    color:white;
+
+}
+
+
+
+
+
+
+  
+
+@media(max-width:1024px){
+    .parent1 .child1  .flightimg{
+    place-self: center;
+ width: 100%;
+ justify-content: flex-end;
+ margin-top:7vh;
+ 
+
+}
+.parent1 .line{
+  
+ width: 3px;
+ height: 230px;
+ background-color: white;
+place-self: center;
+text-align: center;
+align-items: center;
+justify-content: center;
+margin:auto;
+
+}
+
+.parent1 .child1 .logo{
+ display: flex;
+ flex-direction: column;
+ gap: 4rem;
+ list-style-type: none;
+
+height: auto;
+width: auto;
+margin: auto;
+    
+}
+
+.parent1 .child1 .logo li{
+    font-size:2rem;
+    display: flex;
+    justify-content: center;
+
+       place-self: center;
+      
+}
+.parent1 .child1 .logo li a{
+    text-decoration: none;
+    color:white;
+
+}
+
+
+
+}
+.parent1 .child2 .content{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    
+   
+}
+
+
+
+.parent1 .child2 .title1,.title2{
+    display: flex;
+    margin: 0;
+    font-size: 3vw;
+    font-weight: 900;
+    text-shadow: 1px 1px 0 #fff;
+  
+
+}
+
+.parent1 .child2 .content .title3{
+    margin: 0;
+    font-size: 3vw;
+font-weight: 900;
+color: transparent;
+-webkit-text-stroke: 2px white;
+letter-spacing:5px;
+
+    
+
+}.parent1 .child2 .content .title4{
+    display: flex;
+   
+    height:fit-content;
+    width: 80%;
+   
+    font-size: 1.2rem;
+    flex-direction: column;
+
+}
+.parent1  .content .title5{
+ 
+margin-top: 2rem;
+    width: 8vw;
+    height: 4vh;
+    justify-content: center;
+  align-items: center;
+
+}
+.parent1  .content .title5 .button{
+    cursor: pointer;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color:darkcyan;
+    color: white;
+    border: none;
+
+
+}
+.parent1  .content .title5 .button:hover{
+      background-color:rgb(0, 160, 160);
+}
+.parent1  .content .title5 .button h2{
+    font-size: 1rem;
+
+}
+
+@media(max-width:1024px){
+    .parent1 .child2 .content{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+   
+}
+.parent1 .child2 .title1{
+   
+    font-size:14vw;
+   
+  
+}
+
+.parent1 .child2 .title2{
+  
+    font-size:7vw;
+   
+
+  
+
+}
+
+.parent1 .child2 .content .title3{
+  
+    font-size: 7vw;
+
+    
+
+}.parent1 .child2 .content .title4{
+  
+    height:fit-content;
+    width: 90%;
+    margin-top: 7vh;
+ 
+
+}
+.parent1  .content .title5{
+ 
+
+    width:30vw;
+    height: 4vh;
+    justify-content: center;
+  align-items: center;
+  margin-top: 8vh;
+
+}
+.parent1  .content .title5 .button{
+    cursor: pointer;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color:darkcyan;
+    color: white;
+
+
+}
+.parent1  .content .title5 .button h2{
+    font-size: 1rem;
+
+}
+
+
+}
+
+
+
+
+
+
+.section1 .parent2 .child1 .nav{
+    display: flex;
+
+
+}
+
+.section1 .parent2 .child1 .nav .lists{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+
+}
+.section1 .parent2 .child1 .nav .lists li{
+   list-style-type: none;
+
+}
+.section1 .parent2 .child1 .nav .lists li a{
+   text-decoration: none;
+   color: white;
+   font-weight: 600;
+
+}
+.section1 .parent2 .child1 .nav .lists li .search-container{
+
+    display: flex;
+    background: white;
+    padding: 10px 15px ;
+    border: 2px rgb(0, 117, 98);
+    border-radius: 25px;
+
+  
+}
+.section1 .parent2 .child1 .nav .lists li .search-container input{
+    border: none;
+    outline: none;
+    font-size: 17px;
+}
+.section1 .parent2 .child1 .nav .lists li .search-container  i{
+    color:rgb(0, 117, 98);
+    font-size: 25px;
+    text-decoration: none;
+     cursor: pointer;
+     align-items: center;
+
+}
+.section1 .parent2 .child1 .nav .lists li button{
+    border-radius: 25px;
+    width: 5vw;
+    height: 4vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    background:rgb(0, 117, 98) ;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.section1 .parent2 .child1 .nav .lists li button:hover{
+  background:rgb(0, 145, 121) ;
+}
+.section1 .parent2 .child1 .nav .lists li button h3{
+justify-content: center;
+    font-size: 1rem;
+ 
+}
+
+.section1 .parent2 .child2{
+    display: flex;
+      flex-direction: row;
+ gap: 2rem;
+
+}
+.section1 .parent2 .child2 .places{
+width: 12vw;
+
+height: 64vh;
+flex-direction: column;
+background:#e9e9e9;
+}
+
+.parent2 .child2 .places img{
+    display: flex;
+width: 100%;
+height: 20vh;
+    
+}
+.section1 .parent2 .child2 .places h2{
+   font-size: 1.4rem;
+   padding-left: 10px;
+   margin-bottom: 0;
+   font-weight: 500;
+   
+}
+
+.section1 .parent2 .child2 .places p{
+color:gray;
+display: flex;
+padding: 10px;
+line-height: 1.5;
+font-weight:400 ;
+margin:0;
+}
+.section1 .parent2 .child2 .places a{
+    color: white;
+}
+
+.section1 .parent2 .child2 .places button {
+display: flex;
+height: 4vh;
+width: 6vw;
+margin: 10px;
+align-items: center;
+justify-content: center;
+  background:rgb(0, 145, 121) ;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+@media(max-width:820px){
+    .section1 .parent2 .child2 .places{
+width:auto;
+
+
+height: 64vh;
+flex-direction: column;
+background:#e9e9e9;
+}
+
+}
+
+@media(max-width:1024px){
+    .section1 .parent2 .child1 .nav{
+    display: flex;
+   
+
+}
+
+.section1 .parent2 .child1 .nav .lists{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+
+}
+.section1 .parent2 .child1 .nav .lists li{
+   list-style-type: none;
+
+}
+.section1 .parent2 .child1 .nav .lists li a{
+   text-decoration: none;
+   color: white;
+   font-weight: 600;
+
+}
+.section1 .parent2 .child1 .nav .lists li .search-container{
+
+    display: flex;
+    background: white;
+    padding: 10px 15px ;
+    border: 2px rgb(0, 117, 98);
+    border-radius: 25px;
+
+  
+}
+.section1 .parent2 .child1 .nav .lists li .search-container input{
+    border: none;
+    outline: none;
+    font-size: 17px;
+}
+.section1 .parent2 .child1 .nav .lists li .search-container  i{
+    color:rgb(0, 117, 98);
+    font-size: 25px;
+    text-decoration: none;
+     cursor: pointer;
+     align-items: center;
+
+}
+.section1 .parent2 .child1 .nav .lists li button{
+    border-radius: 25px;
+    width: 10vw;
+    height: 4vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    background:rgb(0, 117, 98) ;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.section1 .parent2 .child1 .nav .lists li button:hover{
+  background:rgb(0, 145, 121) ;
+}
+.section1 .parent2 .child1 .nav .lists li button h3{
+justify-content: center;
+    font-size: 1rem;
+ 
+}
+
+.section1 .parent2 .child2{
+    display: flex;
+      flex-direction: row;
+ gap: 2rem;
+ justify-content: center;
+
+}
+.section1 .parent2 .child2 .places{
+width:auto;
+
+
+height: 54vh;
+flex-direction: column;
+background:#e9e9e9;
+}
+
+.parent2 .child2 .places img{
+    display: flex;
+width: 100%;
+height: 20vh;
+    
+}
+.section1 .parent2 .child2 .places h2{
+   font-size: 1.4rem;
+   padding-left: 20px;
+   margin-bottom: 0;
+   font-weight: 500;
+   
+}
+
+.section1 .parent2 .child2 .places p{
+color:gray;
+display: flex;
+padding: 30px;
+
+line-height: 1.5;
+font-weight:400 ;
+margin:0;
+}
+.section1 .parent2 .child2 .places a{
+    color: white;
+   
+}
+
+.section1 .parent2 .child2 .places button {
+display: flex;
+height: 4vh;
+width: 15vw;
+margin: 30px;
+align-items: end;
+justify-content: center;
+  background:rgb(0, 145, 121) ;
+  color: white;
+  border: none;
+  cursor: pointer;
+ 
+}
+
+}
+@media(max-width:768px){
+       .section1 .parent2 .child1 .nav{
+    display: flex;
+   
+
+}
+
+.section1 .parent2 .child1 .nav .lists{
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+
+}
+.section1 .parent2 .child1 .nav .lists li{
+   list-style-type: none;
+   font-size: 10px;
+
+}
+.section1 .parent2 .child1 .nav .lists li a{
+   text-decoration: none;
+   color: white;
+   font-weight: 600;
+
+}
+.section1 .parent2 .child1 .nav .lists li .search-container{
+
+    display: flex;
+    background: white;
+    padding: 10px 15px ;
+    border: 2px rgb(0, 117, 98);
+    border-radius: 25px;
+
+  
+}
+.section1 .parent2 .child1 .nav .lists li .search-container input{
+    border: none;
+    outline: none;
+    font-size: 10px;
+}
+.section1 .parent2 .child1 .nav .lists li .search-container  i{
+    color:rgb(0, 117, 98);
+    font-size: 15px;
+    text-decoration: none;
+     cursor: pointer;
+     align-items: center;
+
+}
+.section1 .parent2 .child1 .nav .lists li button{
+    border-radius: 25px;
+    width: 12vw;
+    height: 3vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    background:rgb(0, 117, 98) ;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.section1 .parent2 .child1 .nav .lists li button:hover{
+  background:rgb(0, 145, 121) ;
+}
+.section1 .parent2 .child1 .nav .lists li button h3{
+justify-content: center;
+font-size: 10px;
+ 
+}
+
+.section1 .parent2 .child2{
+    display: flex;
+      flex-direction: column;
+ gap: 2rem;
+ justify-content: center;
+    width:;
+}
+.section1 .parent2 .child2 .places{
+width:70vw;
+
+
+height: auto;
+flex-direction: column;
+background:#e9e9e9;
+}
+.section1 .parent2 .child2 .places button {
+display: flex;
+height: 5vh;
+width: 25vw;
+}
+
+
+
+}
+
+
+
+
+
+.section1 .parent2 .child3{
+     
+    position: relative;
+
+}
+.section1 .parent2 .child3 img{
+    position: absolute;
+    top: 20%;
+}
+
+
+
+
+
+.section2 .information{
+    
+    display: flex;
+
+width: 40%;
+height: 100%;
+justify-content: center;
+flex-direction: column;
+align-items: center;
+color: white;
+
+}
+.section2 .information h2{
+color: aquamarine;
+margin: 0;
+font-weight: 500;
+}
+.section2 .information h4{
+    margin: 0;
+    font-weight: 400;
+
+}
+
+.section2 .information .list1{
+
+  display: flex;
+  white-space: nowrap; 
+  gap: 2rem;
+  list-style-type: none;
+  cursor: pointer;
+
+}
+.section2 .information .list2{
+
+    margin: 0;
+    display: flex;
+    gap: 2rem;
+    font-size: x-large;
+    text-transform: none;
+
+}
+
+.section2 .information .list2 a{
+
+    color: white;
+        text-transform: none;
+
+}
+
+@media(max-width:768px)
+{
+    .main2{
+      
+    }
+    .section2 .information{
+    
+width: 80%;
+height: 100%;
+
+}
+
+.section2 .information .list1{
+  padding: 0;
+font-size: 0.8rem;
+  gap: 3vw;
+
+    
+}
+
+}
